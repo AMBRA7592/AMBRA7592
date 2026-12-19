@@ -6,7 +6,7 @@ CRM and marketing-technology specialist (Salesforce, Veeva Vault CRM) and indepe
 
 | Project | Pull request | Type and credit |
 |---|---|---|
-| [xarray](https://github.com/pydata/xarray) | [#11837](https://github.com/pydata/xarray/pull/11837) Fix dimension reconstruction in `to_unstacked_dataset` | Bug fix · [v2026.12.0 release notes](https://github.com/pydata/xarray/blob/v2026.12.0/doc/whats-new.rst#L316-L319) |
+| [xarray](https://github.com/pydata/xarray) | [#11837](https://github.com/pydata/xarray/pull/11837) Fix dimension reconstruction in `to_unstacked_dataset` | Bug fix · [v2026.12.0 release notes](https://github.com/pydata/xarray/blob/v2026.12.0/doc/whats-new.rst?plain=1#L316-L319) |
 | [zarr-python](https://github.com/zarr-developers/zarr-python) | [#4117](https://github.com/zarr-developers/zarr-python/pull/4117) Skip object store prefix markers in `list_dir` | Bug fix · [v3.3.0 release notes](https://github.com/zarr-developers/zarr-python/releases/tag/v3.3.0) |
 | [LaTeXML](https://github.com/brucemiller/LaTeXML) | [#2806](https://github.com/brucemiller/LaTeXML/pull/2806) Add `dirtytalk` binding | Package binding · later [ported to Rust in latexml-oxide](https://github.com/dginev/latexml-oxide/blob/0.8.0/latexml_package/src/package/dirtytalk_sty.rs) |
 | [SciPy](https://github.com/scipy/scipy) | [#25569](https://github.com/scipy/scipy/pull/25569) Avoid `czt` example aspect warning | Documentation |
